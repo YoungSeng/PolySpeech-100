@@ -1,0 +1,107 @@
+{
+  "rewrite_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "generate": {
+    "max_new_tokens": 2048,
+    "temperature": 0.7,
+    "top_p": 0.9
+  },
+  "tts_model_dirname": "Fun-CosyVoice3-0.5B",
+  "tts_method": "inference_instruct2",
+  "dialects": {
+    "sichuan": {
+      "dialect_cn": "四川",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【四川话】（四川 dialect）。\n\n以下是一些【四川话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 你在做什么？\n四川话: 你在搞啥子？\n\n普通话: 我的鞋子去哪里了？\n四川话: 我的孩儿跑哪切了？\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用四川话表达。<|endofprompt|>"
+    },
+    "hubei": {
+      "dialect_cn": "湖北",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【湖北话】（湖北 dialect）。\n\n以下是一些【湖北话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 你在干什么？\n湖北话: 你勒搞么斯？\n\n普通话: 我不知道。\n湖北话: 我晓不得。\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用湖北话表达。<|endofprompt|>"
+    },
+    "cantonese": {
+      "dialect_cn": "广东",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【广东话】（广东 dialect）。\n\n以下是一些【广东话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 请问厕所在哪里？\n广东话: 唔该，厕所喺边度？\n\n普通话: 我很喜欢吃这个。\n广东话: 我好钟意食呢个。\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用广东话表达。<|endofprompt|>"
+    },
+    "wuzhong": {
+      "dialect_cn": "吴忠",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【吴忠话】（吴忠 dialect）。\n\n以下是一些【吴忠话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 你去哪里？\n吴忠话: 你阿达去呢？\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用吴忠话表达。<|endofprompt|>"
+    },
+    "shan1xi": {
+      "dialect_cn": "山西",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【山西话】（山西 dialect）。\n\n以下是一些【山西话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 你在做什么？\n山西话: 你在闹甚了？\n\n普通话: 很好。\n山西话: 不赖。\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用山西话表达。<|endofprompt|>"
+    },
+    "suhang": {
+      "dialect_cn": "苏杭",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【苏杭话】（苏杭 dialect）。\n\n以下是一些【苏杭话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 这个东西真好。\n苏杭话: 格个物事真灵个。\n\n普通话: 不可以这样做的。\n苏杭话: 弗好实概做个哉。\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用苏杭话表达。<|endofprompt|>"
+    },
+    "shanghai": {
+      "dialect_cn": "上海",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【上海话】（上海 dialect）。\n\n以下是一些【上海话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 你好，你吃饭了吗？\n上海话: 侬好，侬饭吃过伐？\n\n普通话: 他在说什么？\n上海话: 伊勒讲点啥个物事？\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用上海话表达。<|endofprompt|>"
+    },
+    "hunan": {
+      "dialect_cn": "湖南",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【湖南话】（湖南 dialect）。\n\n以下是一些【湖南话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 干什么？\n湖南话: 搞么子？\n\n普通话: 没有。\n湖南话: 冒得。\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用湖南话表达。<|endofprompt|>"
+    },
+    "shan3xi": {
+      "dialect_cn": "陕西",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【陕西话】（陕西 dialect）。\n\n以下是一些【陕西话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 这个非常好。\n陕西话: 这个嘹咋咧！\n\n普通话: 你在干什么？\n陕西话: 你弄啥呢嘛？\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用陕西话表达。<|endofprompt|>"
+    },
+    "minnan": {
+      "dialect_cn": "闽南",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【闽南话】（闽南 dialect）。\n\n以下是一些【闽南话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 你吃了吗？\n闽南话: 汝食未？\n\n普通话: 都是自己人。\n闽南话: 拢是胶己人。\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用闽南话表达。<|endofprompt|>"
+    },
+    "henan": {
+      "dialect_cn": "河南",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【河南话】（河南 dialect）。\n\n以下是一些【河南话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 你在做什么？\n河南话: 你弄啥嘞？\n\n普通话: 行不行？\n河南话: 中不中？\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用河南话表达。<|endofprompt|>"
+    },
+    "shandong": {
+      "dialect_cn": "山东",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【山东话】（山东 dialect）。\n\n以下是一些【山东话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 我们这里的人。\n山东话: 俺们这儿的人。\n\n普通话: 你怎么才来？\n山东话: 你咋才来哩？\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用山东话表达。<|endofprompt|>"
+    },
+    "jiangxi": {
+      "dialect_cn": "江西",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【江西话】（江西 dialect）。\n\n以下是一些【江西话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 吃饭了吗？\n江西话: 恰饭啵？\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用江西话表达。<|endofprompt|>"
+    },
+    "ningxia": {
+      "dialect_cn": "宁夏",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【宁夏话】（宁夏 dialect）。\n\n以下是一些【宁夏话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 非常漂亮。\n宁夏话: 长得好看着呢。\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用宁夏话表达。<|endofprompt|>"
+    },
+    "gansu": {
+      "dialect_cn": "甘肃",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【甘肃话】（甘肃 dialect）。\n\n以下是一些【甘肃话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 你在哪里？\n甘肃话: 你在哪达？\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用甘肃话表达。<|endofprompt|>"
+    },
+    "yunnan": {
+      "dialect_cn": "云南",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【云南话】（云南 dialect）。\n\n以下是一些【云南话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 吃饭了吗？\n云南话: 吃饭没得？\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用云南话表达。<|endofprompt|>"
+    },
+    "dongbei": {
+      "dialect_cn": "东北",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【东北话】（东北 dialect）。\n\n以下是一些【东北话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 膝盖疼。\n东北话: 波棱盖儿疼。\n\n普通话: 别磨蹭了。\n东北话: 别磨叽了，麻溜的。\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用东北话表达。<|endofprompt|>"
+    },
+    "guizhou": {
+      "dialect_cn": "贵州",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【贵州话】（贵州 dialect）。\n\n以下是一些【贵州话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 你要去哪里？\n贵州话: 你要克哪点？\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用贵州话表达。<|endofprompt|>"
+    },
+    "tianjin": {
+      "dialect_cn": "天津",
+      "rewrite_user": "你是一个精通中国各地方言的语言专家。请将以下的标准普通话文本（包括文章段落、问题和四个选项）改写为地道的【天津话】（天津 dialect）。\n\n以下是一些【天津话】的改写参考范例，请学习其中的词汇选择、句式结构和语气助词：\n--- 参考范例开始 ---\n普通话: 这是什么？\n天津话: 介似嘛玩意儿？\n\n普通话: 特别有趣。\n天津话: 倍儿哏儿。\n--- 参考范例结束 ---\n\n要求：\n1. 保持原意不变，但必须使用该方言特有的词汇、句式和语气助词。\n2. 保持回答选项的正确性逻辑。\n3. 输出格式必须严格遵循JSON格式，包含 keys: \"refined_passage\", \"refined_question\", \"refined_options\"。\n4. \"refined_options\" 应该是一个包含4个改写后选项字符串的列表。\n\n待处理文本：\n【文章】：{passage}\n【问题】：{question}\n【选项】：\n选项1: {option1}\n选项2: {option2}\n选项3: {option3}\n选项4: {option4}\n\n请直接输出JSON结果，不要包含其他分析或Markdown标记。",
+      "tts_instruction": "You are a helpful assistant. 请用天津话表达。<|endofprompt|>"
+    }
+  }
+}

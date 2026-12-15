@@ -56,6 +56,7 @@ python prepare_dataset.py --lang all --output_dir ./Restored-PolySpeech
 ```
 
 [//]: # (This will create a ./Restored-PolySpeech directory containing the uncompressed dataset folders &#40;e.g., `./Restored-PolySpeech/lang=eng_Latn`&#41;.)
+> For the 19 Chinese dialects (Section 3.2.2 of the paper), prompt templates and synthesis settings are documented in [`docs/dialect_generation.md`](docs/dialect_generation.md) and [`docs/dialect_prompts.json`](docs/dialect_prompts.json).
 
 ## Running Inference
 
